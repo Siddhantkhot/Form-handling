@@ -1,0 +1,85 @@
+body {
+    font-family: "Edu NSW ACT Cursive", cursive;
+    background-color: rgb(36, 206, 127);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#contactForm {
+    background: #ffffff ;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(8, 182, 52, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color:rgb(4, 4, 4);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #111;
+    border-radius: 10px;
+    box-sizing: border-box; 
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-family:"Edu NSW ACT Cursive", cursive ;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0b9a42;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 1rem;
+    margin-top: 0.25rem;
+    min-height: 1em; 
+}
+
+#successMessage {
+    color: #28a745;
+    background-color: #000000;
+    border: 1px solid #3e7e3f;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-top: 1rem;
+    text-align: center;
+    display: none; 
+}
